@@ -16,3 +16,6 @@ then
 $ vagrant ssh
 
 to access the shell.
+
+## update 15 Aug 2025
+moved from customizedcode to customized-code
